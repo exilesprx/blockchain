@@ -244,11 +244,11 @@ importers:
         specifier: workspace:*
         version: link:../common
       h3:
-        specifier: ^2.0.8
-        version: 2.0.8(crossws@0.4.17(srvx@1.0.8))
+        specifier: ^2.1.0
+        version: 2.1.0(crossws@0.4.17(srvx@1.0.9))
       listhen:
         specifier: ^1.10.1
-        version: 1.10.1(srvx@1.0.8)
+        version: 1.10.1(srvx@1.0.9)
       std-env:
         specifier: 'catalog:'
         version: 4.3.0
@@ -1500,8 +1500,8 @@ packages:
   h3@1.15.11:
     resolution: {integrity: sha512-L3THSe2MPeBwgIZVSH5zLdBBU90TOxarvhK9d04IDY2AmVS8j2Jz2LIWtwsGOU3lu2I5jCN7FNvVfY2+XyF+mg==}
 
-  h3@2.0.8:
-    resolution: {integrity: sha512-ENuKlF9kC6E6PrvY1PUyE0qkrnnPTIt2/v48uyEEfTVfgoiqBCE0uwwf++2XrWwT1gxjQBDLQ8PAsmZVniKvTw==}
+  h3@2.1.0:
+    resolution: {integrity: sha512-wyJkpg7aRVmuGetgeHUGzhY69EcF1uyhj8PnOrputSrIdWEiwKL5eGz7ZwaiqhyC0BW/0bQ5bsWGsOZssswbiw==}
     engines: {node: '>=20.19.0'}
     hasBin: true
     peerDependencies:
@@ -1837,8 +1837,8 @@ packages:
     resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
     engines: {node: '>=6.0.0'}
 
-  srvx@1.0.8:
-    resolution: {integrity: sha512-ngFS/J6St4PJfHRHGjr78xkPPtbyXtdMOLNE4x/XZunEK3OhV7aGUWMHf9WTUEy6wm1U0W4okkd82ZFFWRVQTw==}
+  srvx@1.0.9:
+    resolution: {integrity: sha512-F3Wi32GRJltb2BV7lhLlja8ppkQAFjFLWDCyDvQsRv2kmirPZv92Zju5llHtpN8hroj+9DFkY+5vyHc6lnHMDQ==}
     engines: {node: '>=20.16.0'}
     hasBin: true
 
@@ -2756,9 +2756,9 @@ snapshots:
     dependencies:
       uncrypto: 0.1.3
 
-  crossws@0.4.17(srvx@1.0.8):
+  crossws@0.4.17(srvx@1.0.9):
     optionalDependencies:
-      srvx: 1.0.8
+      srvx: 1.0.9
 
   debug@4.4.3:
     dependencies:
@@ -2856,12 +2856,12 @@ snapshots:
       ufo: 1.6.4
       uncrypto: 0.1.3
 
-  h3@2.0.8(crossws@0.4.17(srvx@1.0.8)):
+  h3@2.1.0(crossws@0.4.17(srvx@1.0.9)):
     dependencies:
       rou3: 1.0.0
-      srvx: 1.0.8
+      srvx: 1.0.9
     optionalDependencies:
-      crossws: 0.4.17(srvx@1.0.8)
+      crossws: 0.4.17(srvx@1.0.9)
 
   http-shutdown@1.2.2: {}
 
@@ -2942,12 +2942,12 @@ snapshots:
 
   lines-and-columns@1.2.4: {}
 
-  listhen@1.10.1(srvx@1.0.8):
+  listhen@1.10.1(srvx@1.0.9):
     dependencies:
       '@parcel/watcher-wasm': 2.6.0
       citty: 0.2.2
       consola: 3.4.2
-      crossws: 0.4.17(srvx@1.0.8)
+      crossws: 0.4.17(srvx@1.0.9)
       defu: 6.1.7
       get-port-please: 3.2.0
       h3: 1.15.11
@@ -3198,7 +3198,7 @@ snapshots:
 
   source-map-js@1.3.0: {}
 
-  srvx@1.0.8: {}
+  srvx@1.0.9: {}
 
   stack-trace@0.0.10: {}
 

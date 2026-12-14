@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@blockchain/common": "workspace:*",
-    "h3": "^2.0.8",
+    "h3": "^2.1.0",
     "listhen": "^1.10.1",
     "std-env": "catalog:"
   }
